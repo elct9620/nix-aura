@@ -1,5 +1,6 @@
 # AI
 brew 'cog'
+cask 'llama-app' # Menu bar app, serves on demand instead of a resident daemon
 
 # Development
 brew 'gnupg'
