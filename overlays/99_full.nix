@@ -15,6 +15,7 @@ with super;
       auraRust
       auraJava
       auraGodot
+      auraFormal
       auraTemplateCmd
     ];
   };
