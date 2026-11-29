@@ -2,14 +2,14 @@
 with pkgs;
 stdenv.mkDerivation rec {
   pname = "spinel";
-  version = "2026.10.25";
+  version = "2026.11.29";
 
   # The release tarball (`make dist`), not the tag's source archive: it vendors
   # prism and rbs so `make deps` needs no network, and records in .spinel-dist
   # the revision and release a git-less tree cannot derive.
   src = fetchurl {
     url = "https://github.com/matz/spinel/releases/download/${version}/spinel-${version}.tar.xz";
-    hash = "sha256-4TxzYOT4RbSmufNKgPtrgn+VCkgNGqM55ssl5ctho7A=";
+    hash = "sha256-9Za2/+rA3AvKeYMCiHdOD6qBAq97i7lyMFXss8Bkf48=";
   };
 
   # The build generates lib/spinel_rt_responds_generated.h with a Ruby script

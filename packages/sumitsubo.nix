@@ -75,13 +75,13 @@ let
 in
 stdenv.mkDerivation rec {
   pname = "sumitsubo";
-  version = "0.1.0-preview15";
+  version = "0.1.0-preview16";
 
   src = fetchFromGitHub {
     owner = "elct9620";
     repo = "sumitsubo";
     rev = "v${version}";
-    hash = "sha256-cULy03tWvQC+gUFgvkmQkKWgXLPeSkBptZ3U1i1kwHU=";
+    hash = "sha256-FogDllyzGteSu8+83pB5ygF8n8c75P/GR1Pxl6Z0/FM=";
   };
 
   nativeBuildInputs = [ spinel ];
@@ -134,7 +134,7 @@ stdenv.mkDerivation rec {
     # revision of the tag this derivation fetches.
     substituteInPlace scripts/build_rev.sh \
       --replace-fail 'rev=$(git -C "$root" rev-parse --short=7 HEAD 2>/dev/null || echo unknown)' \
-                     'rev=da97447'
+                     'rev=4a9611b'
     ./scripts/build_rev.sh
   '';
 
