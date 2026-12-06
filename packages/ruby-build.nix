@@ -4,7 +4,7 @@ let
 in
 stdenv.mkDerivation rec {
   pname = "ruby-build";
-  version = "v20261130";
+  version = "v20261204.1";
 
   src = fetchFromGitHub {
     owner = "rbenv";
@@ -12,7 +12,7 @@ stdenv.mkDerivation rec {
     rev = "${version}";
     # NOTE:  Calculate sha256
     # make ruby-build
-    sha256 = "sha256-Nywce3A7+VWvWcLwA7aV5fActwGuMa4k4bmYpy+tYgM=";
+    sha256 = "sha256-J4zhOqTG+CH3PMXg6c+Wzh+8MFon8yO0BETU9dq02kc=";
   };
 
   nativeBuildInputs = [
