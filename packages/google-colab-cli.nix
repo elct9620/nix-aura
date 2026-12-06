@@ -58,7 +58,7 @@ let
 in
 python3Packages.buildPythonApplication rec {
   pname = "google-colab-cli";
-  version = "0.8.0";
+  version = "0.8.1";
   pyproject = true;
 
   src = fetchFromGitHub {
@@ -67,7 +67,7 @@ python3Packages.buildPythonApplication rec {
     rev = "v${version}";
     # NOTE: Calculate sha256
     # make google-colab-cli
-    sha256 = "sha256-/sAyxmZNERy56LUlghvN7O/U4oSfQMk1tE70tMpsA+s=";
+    sha256 = "sha256-ANGYG4zZcP8ILxQlDUQiPvBZ4v8DbEzv5whrKvzR/SM=";
   };
 
   build-system = with python3Packages; [
@@ -114,7 +114,7 @@ python3Packages.buildPythonApplication rec {
   #   through nix-aura, so refuse it and keep the banner pointing there.
   postPatch = ''
     substituteInPlace src/colab_cli/commands/ssh.py \
-      --replace-fail 'argv = [sys.executable, "-m", "colab_cli.cli"]' \
+      --replace-fail 'argv = [path_arg(sys.executable), "-m", "colab_cli.cli"]' \
                      "argv = [\"$out/bin/colab\"]"
 
     substituteInPlace src/colab_cli/auto_update.py \
