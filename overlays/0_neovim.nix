@@ -50,7 +50,11 @@ in
         ]))
         nvim-lspconfig
         obsidian-nvim
+        mini-align
+        mini-pairs
         mini-pick
+        nvim-ts-autotag
+        vim-table-mode
         vim-solarized8
         vim-airline
         vim-indent-guides

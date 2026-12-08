@@ -108,6 +108,15 @@ local group = vim.api.nvim_create_augroup("aura", {})
 vim.api.nvim_create_autocmd("WinEnter", { group = group, command = "setlocal cursorline" })
 vim.api.nvim_create_autocmd("WinLeave", { group = group, command = "setlocal nocursorline" })
 
+-- Create missing parent directories on write, as vim-mkdir did.
+vim.api.nvim_create_autocmd("BufWritePre", {
+  group = group,
+  callback = function(ev)
+    if vim.bo[ev.buf].buftype ~= "" or ev.match:match("^%a[%w+.-]*://") then return end
+    vim.fn.mkdir(vim.fn.fnamemodify(ev.match, ":p:h"), "p")
+  end,
+})
+
 -- Strip trailing whitespace, except in Markdown where two trailing spaces are a line break.
 vim.api.nvim_create_autocmd("BufWritePre", {
   group = group,
