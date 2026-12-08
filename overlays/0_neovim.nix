@@ -19,14 +19,33 @@ in
       packages.aura.start = with vimPlugins; [
         (nvim-treesitter.withPlugins (p: with p; [
           bash
+          beancount
           c
+          cpp
+          css
+          csv
+          dart
+          elixir
+          embedded_template
+          go
           hcl
+          heex
+          html
+          javascript
+          jsdoc
           json
           markdown
           markdown_inline
+          rbs
           ruby
+          rust
+          scss
+          svelte
           terraform
           toml
+          tsx
+          typescript
+          vue
           yaml
         ]))
         nvim-lspconfig
