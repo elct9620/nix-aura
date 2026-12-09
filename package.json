@@ -3,7 +3,7 @@
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.2",
-    "cz-conventional-changelog": "^3.3.0",
+    "cz-conventional-changelog": "^6.1.1",
     "husky": "^9.1.7"
   },
   "config": {
