@@ -12,6 +12,7 @@ with super;
       ansible
       ansible-lint
       # Kubernetes
+      kubectl
       kustomize
       kubernetes-helm
       kubeseal
