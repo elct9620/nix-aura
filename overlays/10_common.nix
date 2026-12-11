@@ -18,7 +18,7 @@ with super;
       glow
       leaf
       batWithAlias
-      silver-searcher
+      silver-searcher-ng
       fd
       ripgrep
       vale # Writing linter

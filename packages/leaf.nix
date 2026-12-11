@@ -14,6 +14,7 @@ rustPlatform.buildRustPackage rec {
   cargoHash = "sha256-cxi+nM5dQ5gF5aKmbq+SO+pF7lBmypZaPw+tVmpYYMs=";
 
   nativeBuildInputs = [ pkg-config ];
+  buildInputs = [ oniguruma ];
 
   doCheck = false;
 

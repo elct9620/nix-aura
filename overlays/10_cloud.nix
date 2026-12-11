@@ -17,8 +17,6 @@ with super;
       kubeseal
       kn
       func
-      # S3
-      minio-client
       # Secrets & Tunnels
       vault
       cloudflared
