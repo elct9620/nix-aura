@@ -3,7 +3,7 @@ with super;
 {
   vim-full = vim-full.override {
     guiSupport = false;
-    darwinSupport = true;
+    darwinSupport = stdenv.hostPlatform.isDarwin;
   };
 
   vimWithConfig = buildEnv {

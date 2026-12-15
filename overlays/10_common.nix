@@ -26,7 +26,6 @@ with super;
       vimWithConfig
       neovimWithConfig
       # Shell
-      coreutils
       tmuxWithConfig
       powerline-go
       zsh-autosuggestions
@@ -45,13 +44,16 @@ with super;
       # System
       htop
       tree
-      reattach-to-user-namespace
       # Utils
       inetutils
       ffmpeg
       # Nix
       direnv
       nix-direnv
+    ] ++ lib.optionals stdenv.hostPlatform.isDarwin [
+      # GNU userland, which Linux already ships
+      coreutils
+      reattach-to-user-namespace
     ];
  };
 }
