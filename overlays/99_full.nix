@@ -17,7 +17,6 @@ with super;
       auraQuality
       auraDomain
       auraCloud
-      auraPid
       auraRuby
       auraPython
       auraGo
@@ -26,7 +25,6 @@ with super;
       auraJava
       auraGodot
       auraFormal
-      auraTemplateCmd
     ];
   };
 

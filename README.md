@@ -33,7 +33,7 @@ nix profile install github:elct9620/nix-aura#lite github:elct9620/nix-aura#pytho
 
 | Preset | Blocks |
 |---|---|
-| `default` | all blocks, plus `aura-pid` and `aura-init` |
+| `default` | all blocks |
 | `lite` | `common` `editor` `view` `system` `writing` `vcs` `forge` `build` `quality` `ruby` `node` |
 
 | Layer | Blocks |
