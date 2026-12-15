@@ -42,6 +42,33 @@
           spinel = pkgs.spinel;
           sumitsubo = pkgs.sumitsubo;
           zhtw-mcp = pkgs.zhtw-mcp;
+
+          # Blocks: install the ones a machine needs, alone or next to a preset.
+          common = pkgs.auraCommon;
+          editor = pkgs.auraEditor;
+          view = pkgs.auraView;
+          data = pkgs.auraData;
+          system = pkgs.auraSystem;
+          media = pkgs.auraMedia;
+          writing = pkgs.auraWriting;
+          vcs = pkgs.auraVcs;
+          forge = pkgs.auraForge;
+          build = pkgs.auraBuild;
+          quality = pkgs.auraQuality;
+          domain = pkgs.auraDomain;
+          cloud = pkgs.auraCloud;
+          ruby = pkgs.auraRuby;
+          node = pkgs.auraNode;
+          python = pkgs.auraPython;
+          go = pkgs.auraGo;
+          rust = pkgs.auraRust;
+          java = pkgs.auraJava;
+          godot = pkgs.auraGodot;
+          formal = pkgs.auraFormal;
+          latest = pkgs-unstable.auraLatestUnstable;
+
+          # Presets
+          lite = pkgs.auraLite;
           default = pkgs.buildEnv {
             name = "aura";
             paths = [

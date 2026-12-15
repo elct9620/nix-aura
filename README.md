@@ -21,11 +21,29 @@ Add below lines in `~/.config/nix/nix.conf` to enable Nix Flake
 experimental-features = nix-command flakes
 ```
 
-Enable `nix profile` for default environment
+Install a preset, then add blocks the machine needs on top of it
 
 ```bash
+# Everything (the macOS workstation)
 nix profile install github:elct9620/nix-aura
+
+# Light development, plus Python on this machine
+nix profile install github:elct9620/nix-aura#lite github:elct9620/nix-aura#python
 ```
+
+| Preset | Blocks |
+|---|---|
+| `default` | all blocks, plus `aura-pid` and `aura-init` |
+| `lite` | `common` `editor` `view` `system` `writing` `vcs` `forge` `build` `quality` `ruby` `node` |
+
+| Layer | Blocks |
+|---|---|
+| Environment (`10_`) | `common` (shell) `editor` `view` `data` `system` `media` `writing` `cloud` |
+| Development (`11_`) | `vcs` `forge` `build` `quality` `domain` |
+| Languages (`20_`) | `ruby` `node` `python` `go` `rust` `java` `godot` `formal` |
+| Channel | `latest` (newer versions from nixpkgs-unstable) |
+
+> Presets name a purpose, not a machine: a machine with extra needs installs blocks next to a preset.
 
 Link `.bashrc` and `.zshrc`
 
@@ -43,7 +61,7 @@ mkdir -p ~/.config/direnv
 ln -s $HOME/.nix-profile/share/nix-direnv/direnvrc ~/.config/direnv/direnvrc
 ```
 
-Link the Godot export templates so the editor uses the nix-pinned build instead of downloading its own copy
+On macOS with the `godot` block, link the Godot export templates so the editor uses the nix-pinned build instead of downloading its own copy
 
 ```bash
 rm -rf ~/Library/Application\ Support/Godot/export_templates
@@ -66,10 +84,11 @@ Locked flake URL:   git+file:///Users/elct9620/Workspace/nix/nix-aura
 Store paths:        /nix/store/nm5bl6w9dqn9m6wvghdgbxpsjsw299b9-aura-full
 ```
 
-Upgrade profile via specify index
+Upgrade profile via specify index, or every installed preset and block at once
 
 ```bash
 nix profile upgrade 0
+nix profile upgrade --all
 ```
 
 ## Usage

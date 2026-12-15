@@ -64,7 +64,7 @@ in
         vim-wakatime
       ];
     };
-    # Only tools the editor alone needs; shared CLIs (ripgrep) live in auraCommon.
+    # Only tools the editor alone needs; shared CLIs (ripgrep) live in auraView.
     extraMakeWrapperArgs = "--prefix PATH : ${lib.makeBinPath [ copilot-language-server ]}";
   };
 }

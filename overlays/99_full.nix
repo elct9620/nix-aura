@@ -5,7 +5,17 @@ with super;
     name = "aura-full";
     paths = [
       auraCommon
-      auraDev
+      auraEditor
+      auraView
+      auraData
+      auraSystem
+      auraMedia
+      auraWriting
+      auraVcs
+      auraForge
+      auraBuild
+      auraQuality
+      auraDomain
       auraCloud
       auraPid
       auraRuby
@@ -17,6 +27,25 @@ with super;
       auraGodot
       auraFormal
       auraTemplateCmd
+    ];
+  };
+
+  # Presets name a purpose, not a machine; a machine that needs more adds
+  # blocks next to a preset instead of getting a preset of its own.
+  auraLite = buildEnv {
+    name = "aura-lite";
+    paths = [
+      auraCommon
+      auraEditor
+      auraView
+      auraSystem
+      auraWriting
+      auraVcs
+      auraForge
+      auraBuild
+      auraQuality
+      auraRuby
+      auraNode
     ];
   };
 }
