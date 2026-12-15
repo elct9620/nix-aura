@@ -38,12 +38,13 @@ nix profile install github:elct9620/nix-aura#lite github:elct9620/nix-aura#pytho
 
 | Layer | Blocks |
 |---|---|
-| Environment (`10_`) | `common` (shell) `editor` `view` `data` `system` `media` `writing` `cloud` |
+| Environment (`10_`) | `common` (shell) `editor` `view` `data` `system` `media` `writing` `cloud` `ml` `agent` `agent-tools` |
 | Development (`11_`) | `vcs` `forge` `build` `quality` `domain` |
 | Languages (`20_`) | `ruby` `node` `python` `go` `rust` `java` `godot` `formal` |
-| Channel | `latest` (newer versions from nixpkgs-unstable) |
 
 > Presets name a purpose, not a machine: a machine with extra needs installs blocks next to a preset.
+>
+> A package that needs a newer version than stable nixpkgs comes from nixpkgs-unstable inside its own block, with the reason beside it.
 
 Link `.bashrc` and `.zshrc`
 

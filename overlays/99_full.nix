@@ -17,6 +17,9 @@ with super;
       auraQuality
       auraDomain
       auraCloud
+      auraMl
+      auraAgent
+      auraAgentTools
       auraRuby
       auraPython
       auraGo

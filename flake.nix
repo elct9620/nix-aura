@@ -50,6 +50,9 @@
           data = pkgs.auraData;
           system = pkgs.auraSystem;
           media = pkgs.auraMedia;
+          ml = pkgs.auraMl;
+          agent = pkgs.auraAgent;
+          agent-tools = pkgs.auraAgentTools;
           writing = pkgs.auraWriting;
           vcs = pkgs.auraVcs;
           forge = pkgs.auraForge;
@@ -65,17 +68,10 @@
           java = pkgs.auraJava;
           godot = pkgs.auraGodot;
           formal = pkgs.auraFormal;
-          latest = pkgs-unstable.auraLatestUnstable;
 
           # Presets
           lite = pkgs.auraLite;
-          default = pkgs.buildEnv {
-            name = "aura";
-            paths = [
-              pkgs-unstable.auraLatestUnstable
-              pkgs.auraFull
-            ];
-          };
+          default = pkgs.auraFull;
         };
 
         devShells.default = import ./shell.nix { inherit pkgs; };
