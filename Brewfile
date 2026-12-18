@@ -32,5 +32,8 @@ cask 'mactex' # Template: https://github.com/blxkex/Latex-Notes-Templates
 # Network
 brew 'wireguard-tools' # Command Line for Wireguard related tools development
 
+# Remote
+cask 'moonlight' # Official signed build; nixpkgs darwin build isn't cached
+
 # Cloud
 brew 'juju'
