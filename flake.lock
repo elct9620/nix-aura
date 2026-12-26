@@ -131,11 +131,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1796797817,
-        "narHash": "sha256-Igb4N2bd94jiDiXLGApBWMe9hKcxhz0cP5GCK5d76zI=",
+        "lastModified": 1797894218,
+        "narHash": "sha256-iJg6PeCjJ0g2QbWB/U3uNJBwk3+OkMgwQHThh1uQMAM=",
         "owner": "sysprog21",
         "repo": "zhtw-mcp",
-        "rev": "f8f73008ca3d09a8948c0368c0feed2c497218d7",
+        "rev": "56bd96af0423e354b6474668e92e0e608fc1716e",
         "type": "github"
       },
       "original": {
