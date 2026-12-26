@@ -5,7 +5,6 @@ with super;
   auraEditor = buildEnv {
     name = "aura-editor";
     paths = [
-      vimWithConfig
       neovimWithConfig
     ];
   };

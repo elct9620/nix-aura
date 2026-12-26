@@ -125,7 +125,7 @@ setopt INC_APPEND_HISTORY
 alias be="bundle exec"
 alias rake='noglob rake'
 
-export EDITOR=vim
+export EDITOR=nvim
 
 # Devbox as package manager
 [ $(command -v devbox) ] && eval "$(devbox global shellenv --init-hook)"

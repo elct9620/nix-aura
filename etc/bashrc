@@ -39,7 +39,7 @@ bind '"\e[Z":complete'
 # Aliases
 alias be="bundle exec"
 
-export EDITOR=vim
+export EDITOR=nvim
 export GPG_TTY=$(tty)
 
 # Devbox as package manager

@@ -94,9 +94,11 @@ nix profile upgrade --all
 
 ## Usage
 
-### vim
+### Neovim
 
-The `vim` is design to use [elct9620-vim](https://github.com/elct9620/elct9620-vim) with Plug, please clone it into `~/.vim` before use the command.
+The editor is `nvim`, and `EDITOR` points to it. Its configuration and plugins are built in, so nothing has to be cloned or linked. There is no `vim` alias: `vim` runs whatever the system ships.
+
+> The former Vim setup (`overlays/0_vim.nix`, `config/vimrc`) stays in the repository as a fallback but is not installed.
 
 ### rbenv
 
